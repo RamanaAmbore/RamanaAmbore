@@ -1,4 +1,4 @@
-<h1 align="center">Ramana Ambore, FRM, CCAP</h1>
+<h1 align="center">Ramana Ambore, FRM, CFA L3 Candidate, CCAP</h1>
 <p align="center"><b>Principal FinTech Engineer & Quant Developer</b> — shipping complete production systems across algorithmic trading, fintech, and web platforms, using AI-driven engineering (Claude Code) as a core part of the workflow — architecture, implementation, and testing alike.</p>
 
 <p align="center">
