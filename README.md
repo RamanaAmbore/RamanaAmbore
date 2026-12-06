@@ -2,13 +2,13 @@
 <p align="center"><b>Principal FinTech Engineer & Quant Developer</b> — shipping complete production systems solo across algorithmic trading, fintech, and web platforms, using AI-driven engineering (Claude Code) as a core part of the workflow — architecture, implementation, and testing alike.</p>
 
 <p align="center">
-  <a href="https://my.garp.org/DigitalBadgeFRM?id=0034000001pZImUAAW"><img src="https://img.shields.io/badge/GARP-FRM%20Certified%20(2022)-003865?style=for-the-badge" alt="GARP FRM Certified"/></a>
-  <a href="https://credentials.cfainstitute.org/profile/ramanaraoambore67098/wallet"><img src="https://img.shields.io/badge/CFA%20Institute-Level%203%20Candidate-00205B?style=for-the-badge" alt="CFA Level 3 Candidate"/></a>
-  <a href="https://www.credly.com/badges/e2f0b8fb-d6d7-47d2-9e0b-330d783c16af"><img src="https://img.shields.io/badge/Claude-Certified%20Architect%20Professional%20(CCAP)-D97757?style=for-the-badge" alt="Claude Certified Architect Professional (CCAP)"/></a>
+  <a href="https://my.garp.org/DigitalBadgeFRM?id=0034000001pZImUAAW"><img src="https://img.shields.io/badge/GARP-FRM%20Certified%20(2022)-2C3E50?style=for-the-badge" alt="GARP FRM Certified"/></a>
+  <a href="https://credentials.cfainstitute.org/profile/ramanaraoambore67098/wallet"><img src="https://img.shields.io/badge/CFA%20Institute-Level%203%20Candidate-2E6171?style=for-the-badge" alt="CFA Level 3 Candidate"/></a>
+  <a href="https://www.credly.com/badges/e2f0b8fb-d6d7-47d2-9e0b-330d783c16af"><img src="https://img.shields.io/badge/Claude-Certified%20Architect%20Professional%20(CCAP)-C1664B?style=for-the-badge" alt="Claude Certified Architect Professional (CCAP)"/></a>
 </p>
 <p align="center">
-  <a href="https://www.jkinstitute.ac.in/"><img src="https://img.shields.io/badge/M.S.-Computer%20Science-34495E?style=for-the-badge" alt="Master's in Computer Science"/></a>
-  <a href="https://www.xlri.ac.in/"><img src="https://img.shields.io/badge/XLRI-PGCBM-6B4226?style=for-the-badge" alt="PGCBM, XLRI School of Business"/></a>
+  <a href="https://www.jkinstitute.ac.in/"><img src="https://img.shields.io/badge/M.S.-Computer%20Science-5D4B6B?style=for-the-badge" alt="Master's in Computer Science"/></a>
+  <a href="https://www.xlri.ac.in/"><img src="https://img.shields.io/badge/XLRI-PGCBM-7A6A4F?style=for-the-badge" alt="PGCBM, XLRI School of Business"/></a>
 </p>
 <p align="center">
   <img src="https://img.shields.io/github/followers/RamanaAmbore?style=social" alt="GitHub followers"/>
