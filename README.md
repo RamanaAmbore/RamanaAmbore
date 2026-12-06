@@ -24,15 +24,15 @@ Live production **algorithmic trading platform** at **[ramboq.com](https://rambo
 
 ## Other Projects
 
-### 💍 [Marathakalyanam — Matrimony Platform](https://github.com/RamanaAmbore/matrimony_website)
-Live production matrimonial platform at **marathakalyanam.com** serving the Maratha community across Andhra Pradesh, Telangana, and beyond. Same production-grade stack as the trading platform, applied to a consumer-facing community product — profile matching, image handling, and transactional email.
-
-`Python` `Litestar` `SvelteKit` `PostgreSQL`
-
 ### 🧑‍💻 [Dynamic Portfolio / Resume Builder](https://github.com/RamanaAmbore/profile_builder)
 Live at **[ramanaambore.me](https://ramanaambore.me)**. A single YAML file drives everything — the page, interactive Plotly charts, a dynamically-generated PDF resume, a plain-text ATS-friendly resume, and all SEO/Open Graph/JSON-LD metadata. Edit the YAML once, every surface regenerates.
 
 `Python` `FastAPI` `Jinja2` `Plotly` `Alpine.js` `Tailwind CSS`
+
+### 💍 [Marathakalyanam — Matrimony Platform](https://github.com/RamanaAmbore/matrimony_website)
+Live production matrimonial platform at **marathakalyanam.com** serving the Maratha community across Andhra Pradesh, Telangana, and beyond. Same production-grade stack as the trading platform, applied to a consumer-facing community product — profile matching, image handling, and transactional email.
+
+`Python` `Litestar` `SvelteKit` `PostgreSQL`
 
 ---
 
