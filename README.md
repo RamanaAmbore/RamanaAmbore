@@ -1,10 +1,10 @@
-<h1 align="center">Ramana Ambore, FRM, Claude Certified Architect – Professional</h1>
+<h1 align="center">Ramana Ambore, FRM, CCAP</h1>
 <p align="center"><b>Principal FinTech Engineer & Quant Developer</b> — shipping complete production systems solo across algorithmic trading, fintech, and web platforms.</p>
 
 <p align="center">
   <a href="https://my.garp.org/DigitalBadgeFRM?id=0034000001pZImUAAW"><img src="https://img.shields.io/badge/GARP-FRM%20Certified%20(2022)-003865?style=for-the-badge" alt="GARP FRM Certified"/></a>
   <a href="https://credentials.cfainstitute.org/profile/ramanaraoambore67098/wallet"><img src="https://img.shields.io/badge/CFA%20Institute-Level%203%20Candidate-00205B?style=for-the-badge" alt="CFA Level 3 Candidate"/></a>
-  <a href="https://www.credly.com/badges/e2f0b8fb-d6d7-47d2-9e0b-330d783c16af"><img src="https://img.shields.io/badge/Claude-Certified%20Architect%20Professional-D97757?style=for-the-badge" alt="Claude Certified Architect Professional"/></a>
+  <a href="https://www.credly.com/badges/e2f0b8fb-d6d7-47d2-9e0b-330d783c16af"><img src="https://img.shields.io/badge/Claude-Certified%20Architect%20Professional%20(CCAP)-D97757?style=for-the-badge" alt="Claude Certified Architect Professional (CCAP)"/></a>
 </p>
 <p align="center">
   <img src="https://img.shields.io/github/followers/RamanaAmbore?style=social" alt="GitHub followers"/>
