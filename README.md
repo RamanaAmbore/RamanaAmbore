@@ -29,7 +29,7 @@ Live production **algorithmic trading platform** at **[ramboq.com](https://rambo
 ## Other Projects
 
 ### 🧑‍💻 [Dynamic Portfolio / Resume Builder](https://github.com/RamanaAmbore/profile_builder)
-Live at **[ramanaambore.me](https://ramanaambore.me)**. A single YAML file drives everything — the page, interactive Plotly charts, a dynamically-generated PDF resume, a plain-text ATS-friendly resume, and all SEO/Open Graph/JSON-LD metadata. Edit the YAML once, every surface regenerates.
+Live at **[ramanaambore.me](https://ramanaambore.me)**. A single YAML file drives everything — the page, interactive Plotly charts, a click-to-enlarge project screenshot gallery, a dynamically-generated PDF resume, a plain-text ATS-friendly resume, and all SEO/Open Graph/JSON-LD metadata. Edit the YAML once, every surface regenerates.
 
 `Python` `FastAPI` `Jinja2` `Plotly` `Alpine.js` `Tailwind CSS`
 
