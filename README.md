@@ -1,5 +1,5 @@
 <h1 align="center">Ramana Ambore, FRM, CCAP</h1>
-<p align="center"><b>Principal FinTech Engineer & Quant Developer</b> — shipping complete production systems solo across algorithmic trading, fintech, and web platforms, using AI-driven engineering (Claude Code) as a core part of the workflow — architecture, implementation, and testing alike.</p>
+<p align="center"><b>Principal FinTech Engineer & Quant Developer</b> — shipping complete production systems across algorithmic trading, fintech, and web platforms, using AI-driven engineering (Claude Code) as a core part of the workflow — architecture, implementation, and testing alike.</p>
 
 <p align="center">
   <a href="https://my.garp.org/DigitalBadgeFRM?id=0034000001pZImUAAW"><img src="https://img.shields.io/badge/GARP-FRM%20Certified%20(2022)-2C3E50?style=for-the-badge" alt="GARP FRM Certified"/></a>
@@ -20,7 +20,7 @@
 ## 🏆 Flagship Project
 
 ### 🧮 [RamboQuant — Algorithmic Trading Platform](https://github.com/RamanaAmbore/ramboquant-algo-trader)
-Live production **algorithmic trading platform** at **[ramboq.com](https://ramboq.com)**. Multi-broker (Zerodha Kite / Dhan / Groww) live order execution, options/derivatives analytics (Greeks, payoff diagrams, IV, backtesting with realistic slippage modeling), and an agent-driven automation engine with an owned-session execution architecture, a prod-wide HALT kill-switch, and a full audit trail. Built, deployed, and operated end to end — broker integrations, risk controls, and infra — solo, with Claude Code as an AI engineering partner throughout: feature design, multi-agent code review, and security auditing on a live, real-money system.
+Live production **algorithmic trading platform** at **[ramboq.com](https://ramboq.com)**. Multi-broker (Zerodha Kite / Dhan / Groww) live order execution, options/derivatives analytics (Greeks, payoff diagrams, IV, backtesting with realistic slippage modeling), and an agent-driven automation engine with an owned-session execution architecture, a prod-wide HALT kill-switch, and a full audit trail. Built, deployed, and operated end to end — broker integrations, risk controls, and infra — with Claude Code as an AI engineering partner throughout: feature design, multi-agent code review, and security auditing on a live, real-money system.
 
 `Python` `Litestar` `SvelteKit` `PostgreSQL` `AsyncIO` `Algorithmic Trading` `Quantitative Finance` `Options Trading` `Fintech`
 
