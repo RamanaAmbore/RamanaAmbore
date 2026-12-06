@@ -1,9 +1,13 @@
-<h1 align="center">Ramana Ambore</h1>
-<p align="center"><b>Full-stack engineer who ships complete production systems solo</b> — backend, frontend, deploy, and ops — across trading infrastructure, consumer web platforms, and AI tooling.</p>
+<h1 align="center">Ramana Ambore, FRM</h1>
+<p align="center"><b>Principal FinTech Engineer & Quant Developer</b> — shipping complete production systems solo across algorithmic trading, fintech, and web platforms.</p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RamanaAmbore&show_icons=true&count_private=true&hide_title=true&theme=default" alt="GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamanaAmbore&layout=compact&hide_title=true&theme=default" alt="Top languages" height="165"/>
+  <a href="https://my.garp.org/DigitalBadgeFRM?id=0034000001pZImUAAW"><img src="https://img.shields.io/badge/GARP-FRM%20Certified%20(2022)-003865?style=for-the-badge" alt="GARP FRM Certified"/></a>
+  <a href="https://credentials.cfainstitute.org/profile/ramanaraoambore67098/wallet"><img src="https://img.shields.io/badge/CFA%20Institute-Level%203%20Candidate-00205B?style=for-the-badge" alt="CFA Level 3 Candidate"/></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/RamanaAmbore?style=social" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/RamanaAmbore?style=social" alt="GitHub stars"/>
 </p>
 
 ---
