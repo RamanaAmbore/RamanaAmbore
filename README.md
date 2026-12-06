@@ -1,4 +1,4 @@
-<h1 align="center">Ramana Ambore, FRM</h1>
+<h1 align="center">Ramana Ambore, FRM, Claude Certified Architect – Professional</h1>
 <p align="center"><b>Principal FinTech Engineer & Quant Developer</b> — shipping complete production systems solo across algorithmic trading, fintech, and web platforms.</p>
 
 <p align="center">
