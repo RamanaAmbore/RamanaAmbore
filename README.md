@@ -7,8 +7,8 @@
   <a href="https://www.credly.com/badges/e2f0b8fb-d6d7-47d2-9e0b-330d783c16af"><img src="https://img.shields.io/badge/Claude-Certified%20Architect%20Professional%20(CCAP)-D97757?style=for-the-badge" alt="Claude Certified Architect Professional (CCAP)"/></a>
 </p>
 <p align="center">
-  <a href="https://www.jkinstitute.ac.in/"><img src="https://img.shields.io/badge/M.S.-Computer%20Science-6A0DAD?style=for-the-badge" alt="Master's in Computer Science"/></a>
-  <a href="https://www.xlri.ac.in/"><img src="https://img.shields.io/badge/XLRI-PGCBM-FF6F00?style=for-the-badge" alt="PGCBM, XLRI School of Business"/></a>
+  <a href="https://www.jkinstitute.ac.in/"><img src="https://img.shields.io/badge/M.S.-Computer%20Science-34495E?style=for-the-badge" alt="Master's in Computer Science"/></a>
+  <a href="https://www.xlri.ac.in/"><img src="https://img.shields.io/badge/XLRI-PGCBM-6B4226?style=for-the-badge" alt="PGCBM, XLRI School of Business"/></a>
 </p>
 <p align="center">
   <img src="https://img.shields.io/github/followers/RamanaAmbore?style=social" alt="GitHub followers"/>
